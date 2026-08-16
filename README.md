@@ -12,6 +12,25 @@
   * Python(PC)와 FPGA 간 **UART** 통신으로 노트 및 점수 데이터 송수신
   * **UVM**(Universal Verification Methodology) 기반 Top_Game 모듈 검증
 
+## 개발 환경
+
+<table>
+<tr><td><b>Language</b></td><td>
+<img src="https://img.shields.io/badge/-SYSTEMVERILOG-00A99D?style=for-the-badge&logoColor=white"/>
+<img src="https://img.shields.io/badge/-PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+</td></tr>
+<tr><td><b>Tool</b></td><td>
+<img src="https://img.shields.io/badge/VIVADO-006400?style=for-the-badge&logo=amd&logoColor=white"/>
+</td></tr>
+<tr><td><b>Protocol</b></td><td>
+<img src="https://img.shields.io/badge/-UART-FFC107?style=for-the-badge&logoColor=white"/>
+</td></tr>
+<tr><td><b>Hardware</b></td><td>
+<img src="https://img.shields.io/badge/BASYS3(FPGA)-5BC0DE?style=for-the-badge&logo=amd&logoColor=white"/>
+<img src="https://img.shields.io/badge/-OV7670(Cam)-6C757D?style=for-the-badge&logoColor=white"/>
+</td></tr>
+</table>
+
 ---
 
 ## 담당 역할
