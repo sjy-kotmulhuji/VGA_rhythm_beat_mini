@@ -48,12 +48,14 @@
 #### 모듈 상세
 * **Main Controller**: 게임의 전체 제어 담당(상태 제어, VGA 화면 노트 생성, 판정, 점수 계산 모듈 포함)
   - Main State FSM
-  <img width="1823" height="869" alt="image" src="https://github.com/user-attachments/assets/1aaaddf4-7ab8-4dfa-a114-dd7c8d2e33d2" />
+    <img width="1823" height="869" alt="image" src="https://github.com/user-attachments/assets/1aaaddf4-7ab8-4dfa-a114-dd7c8d2e33d2" />
   
   - 점수 판정 화면
+  
     <img width="611" height="452" alt="image" src="https://github.com/user-attachments/assets/567895dd-9b90-4ac6-a27a-501d0f2ca21b" />
 
   - 판정, 점수 계산 기준(판정선 기준)
+    
     <img width="557" height="119" alt="image" src="https://github.com/user-attachments/assets/62ed2e8a-99a2-4405-a3ea-eccd5e8fa182" />
 
 
